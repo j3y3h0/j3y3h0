@@ -2,10 +2,10 @@
 <div align=left>
 
 
-
+<!--
  [![j3y3h0's github stats](https://github-readme-stats.vercel.app/api?username=j3y3h0&theme=default&show_icons=true)](https://github.com/anuraghazra/github-readme-stats)
- 
  ![Top Langs](https://github-readme-stats.vercel.app/api/top-langs/?username=j3y3h0&layout=compact&hide=HTML,CSS,SCSS,PUG)
+ -->
  
 </div>  
 
