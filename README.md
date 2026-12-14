@@ -10,17 +10,19 @@
 </div>  
 
 ### 🚀 About Me
- - `50%`의 백엔드, `40%`의 프론트엔드, `10%`의 DevOps ...
-   
-안녕하세요, 개발자 j3y3h0입니다.  
 
-<!--
-### 💻 I’m currently working on ...
- - Next.js 기반 웹 플랫폼 프리랜서 개발자로 활동 중입니다. (2025.04 ~ )
-   - <a href="https://stories.amorepacific.com/%EC%95%84%EB%AA%A8%EB%A0%88%ED%8D%BC%EC%8B%9C%ED%94%BD-%EB%B7%B0%ED%8B%B0%EC%99%80-%ED%85%8C%ED%81%AC%EC%9D%98-%EC%97%B0%EA%B2%B0%EB%A1%9C-ces-2025%EB%A5%BC-%EC%82%AC%EB%A1%9C%EC%9E%A1%EB%8B%A4/" target="_blank">아모레퍼시픽, 뷰티와 테크의 연결</a>  
- - 스포츠 데이터 전문 서비스 업체 <a href="https://www.sports2i.com/default.aspx" target="_blank">스포츠투아이</a>에서  
-   데이터 서비스 플랫폼 및 서버 개발을 경험했습니다. (2021.06 ~ 2025.04)
--->
+**AI로 서비스를 처음부터 끝까지 만드는 개발자**입니다.  
+기획부터 설계, 개발, 배포, 운영까지 AI와 함께 빠르게 완성합니다.
+
+전통적인 방식으로 직접 설계하고 운영해 온 경험이 있어,  
+AI에만 의존하지 않고 서비스에 맞는 구조와 품질을 판단합니다.
+
+- 🧩 **Backend** — C# / ASP.NET, Node.js, Python(FastAPI)
+- 🎨 **Frontend** — TypeScript, React, Tailwind CSS
+- ☁️ **Infra** — AWS, NCP, Docker, Nginx, Jenkins
+- 🤖 AI 도구를 적극적으로 활용해 빠르게 만들고, 탄탄하게 다듬습니다.
+
+> 데이터를 다루는 서비스, 실제로 쓰이는 제품을 만드는 것을 좋아합니다.
  
 ### 🔧 My skill is ...
 
