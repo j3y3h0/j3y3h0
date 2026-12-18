@@ -1,32 +1,35 @@
- 
 <div align=left>
-
 
 <!--
  [![j3y3h0's github stats](https://github-readme-stats.vercel.app/api?username=j3y3h0&theme=default&show_icons=true)](https://github.com/anuraghazra/github-readme-stats)
  ![Top Langs](https://github-readme-stats.vercel.app/api/top-langs/?username=j3y3h0&layout=compact&hide=HTML,CSS,SCSS,PUG)
  -->
- 
-</div>  
 
-### 🚀 About Me
+</div>
 
-**AI로 서비스를 처음부터 끝까지 만드는 개발자**입니다.  
-기획부터 설계, 개발, 배포, 운영까지 AI와 함께 빠르게 완성합니다.
+### About Me
 
-전통적인 방식으로 직접 설계하고 운영해 온 경험이 있어,  
-AI에만 의존하지 않고 서비스에 맞는 구조와 품질을 판단합니다.
+서비스를 만들고 운영하는 개발자입니다.
 
-- 🧩 **Backend** — C# / ASP.NET, Node.js, Python(FastAPI)
-- 🎨 **Frontend** — TypeScript, React, Tailwind CSS
-- ☁️ **Infra** — AWS, NCP, Docker, Nginx, Jenkins
-- 🤖 AI 도구를 적극적으로 활용해 빠르게 만들고, 탄탄하게 다듬습니다.
+백엔드를 중심으로 프론트엔드, 인프라까지 다루며
+기획부터 설계, 개발, 배포, 운영까지 직접 경험해 왔습니다.
 
-> 데이터를 다루는 서비스, 실제로 쓰이는 제품을 만드는 것을 좋아합니다.
- 
+요즘은 AI를 적극적으로 활용해서 개발하고 있습니다.
+기술이나 도구에 얽매이지 않고, 기존 시스템과 코드의 구조를
+빠르게 파악해 문제를 해결하는 데 집중합니다.
+
+### Tech Stack
+
+- **Backend** — C# / ASP.NET / Node.js / Python / FastAPI
+- **Frontend** — TypeScript / React / Tailwind CSS
+- **Infra** — AWS / NCP / Docker / Nginx / Jenkins
+
+데이터를 다루는 서비스와 실제로 쓰이는 제품을 만드는 것을 좋아합니다.
+
 ### 🔧 My skill is ...
 
 #### Backend
+
 <div>
   <img src="https://img.shields.io/badge/C%23-239120?style=flat&logo=C%20Sharp&logoColor=white" />
   <img src="https://img.shields.io/badge/ASP.NET%20-5C2D91?style=flat&logo=.NET&logoColor=white" />
@@ -37,6 +40,7 @@ AI에만 의존하지 않고 서비스에 맞는 구조와 품질을 판단합�
 </div>
 
 #### DB & ORM
+
  <div>
   <img src="https://img.shields.io/badge/SQLServer-CC2927?style=flat&logo=Microsoft%20SQL%20Server&logoColor=white" />
   <img src="https://img.shields.io/badge/-MySQL-4479A1?style=flat&logo=MySQL&logoColor=white" />
@@ -67,7 +71,6 @@ AI에만 의존하지 않고 서비스에 맞는 구조와 품질을 판단합�
   <img src="https://img.shields.io/badge/Docker-2496ED?style=flat&logo=Docker&logoColor=white" />
  </div>
 
-
 <!--
  [![Hits](https://hits.seeyoufarm.com/api/count/incr/badge.svg?url=https%3A%2F%2Fgithub.com%2Fj3y3h0&count_bg=%23000000&title_bg=%23555555&icon=&icon_color=%23E7E7E7&title=hits&edge_flat=false)](https://hits.seeyoufarm.com)
 **j3y3h0/j3y3h0** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
@@ -88,5 +91,5 @@ Here are some ideas to get you started:
 - 📫 How to reach me: ...
 - 😄 Pronouns: ...
 - ⚡ Fun fact: ...
- - [스포츠투아이](https://www.sports2i.com/default.aspx) 에서 웹 개발, API 개발 및 유지보수를 하고있습니다.  
+ - [스포츠투아이](https://www.sports2i.com/default.aspx) 에서 웹 개발, API 개발 및 유지보수를 하고있습니다.
 -->
